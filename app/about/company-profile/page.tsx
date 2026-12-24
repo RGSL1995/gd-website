@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 };
 
 const HIGHLIGHTS = [
-  { label: "Incorporated", value: "31st December 1995" },
+  { label: "Incorporated", value: "31-10-1995" },
   { label: "Entity Type", value: "Non-government public limited NBFC" },
   { label: "Registrar", value: "Registrar of Companies, Chandigarh" },
   { label: "NIC Code", value: "74 (Business & Financial Services)" },
@@ -77,13 +77,13 @@ export default function CompanyProfilePage() {
         {/* Overview */}
         <div className="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm space-y-4">
           <p className="text-slate-700 leading-relaxed">
-            <strong className="text-[#0f2942]">GOODLUCK ADVANCES AND FINLEASE LIMITED</strong> is a registered Non-Banking Financial Company (NBFC) incorporated on 31st December 1995. The company is classified as a Non-government public limited entity and is registered with the Registrar of Companies, Chandigarh. It is headquartered in Punjab and operates under NIC Code 74, which includes a range of other business and financial service activities.
+            <strong className="text-[#0f2942]">GOODLUCK ADVANCES AND FINLEASE LIMITED</strong> is a registered Non-Banking Financial Company (NBFC) incorporated on 31-10-1995. The company is classified as a Non-government public limited entity and is registered with the Registrar of Companies, Chandigarh. It is headquartered in Punjab and operates under NIC Code 74, which includes a range of other business and financial service activities.
           </p>
           <p className="text-slate-700 leading-relaxed">
             Historically, the company has focused on offering financial services and business activities, maintaining a stable capital structure and regulatory compliance since inception. The company’s governance is overseen by an experienced board including Mr. Tejinder Singh Walia, Mr. Sadhu Singh Walia, Mrs. Sukhvinder Kaur Walia, Mr. Loveleen Kumar Garg and Mr. Sanjeev Kumar, who bring deep insights into finance and management.
           </p>
           <p className="text-slate-700 leading-relaxed">
-            As of the latest filings, Goodluck Advances and Finlease Limited has an authorized share capital of ₹70 lakhs and a paid-up capital of ₹65.85 lakhs, reflecting a healthy financial base. The company held its most recent Annual General Meeting (AGM) on 30th December 2023, and its financial statements were last filed for the year ending 31st March 2023, in accordance with the Ministry of Corporate Affairs (MCA) norms.
+            As of the latest filings, Goodluck Advances and Finlease Limited has an authorized share capital of ₹70 lakhs and a paid-up capital of ₹65.85 lakhs, reflecting a healthy financial base. The company held its most recent Annual General Meeting (AGM) on 30th September 2026, and its financial statements were last filed for the year ending 31st March 2026, in accordance with the Ministry of Corporate Affairs (MCA) norms.
           </p>
           <p className="text-slate-700 leading-relaxed">
             While primarily engaged in business activities categorized under its NIC code, the company continues to explore opportunities in financial advancement, advisory, and structured commercial engagement, aligning with long-term value creation objectives for its stakeholders.
