@@ -5,14 +5,14 @@ import { PageHeader } from "@/components/PageHeader";
 export const metadata: Metadata = {
   title: "Loan Services",
   description:
-    "Personal Loans, Machinery & Equipment Loans, and Commercial Vehicle Loans from Goodluck Advances and Finlease Limited.",
+    "Commercial Vehicle Loans, Machinery & Equipment Loans, and Personal Loans from Goodluck Advances and Finlease Limited.",
 };
 
 const USP_LIST = [
   "RBI-registered NBFC",
   "Quick loan approval and disbursal",
   "Simple process with minimal documentation",
-  "Tailored Personal and Commercial Loan solutions",
+  "Tailored Commercial and Personal Loan solutions",
   "Transparent terms with no hidden charges",
   "Strong customer support and guidance",
   "Committed to ethical and compliant lending",
@@ -37,12 +37,14 @@ export default function LoanServicesPage() {
         {/* Summary Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <a
-            href="#personal-loan"
+            href="#vehicle-loan"
             className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:border-amber-400 transition-all"
           >
-            <h2 className="text-lg font-bold text-[#0f2942] mb-2">Personal Loan</h2>
+            <h2 className="text-lg font-bold text-[#0f2942] mb-2">
+              Commercial Vehicle Loan
+            </h2>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Quick access to funds for personal needs such as marriage, medical emergencies, school admissions, or household expenses.
+              Easy funding for tractors, trailers, cranes, JCBs, soil compactors, and other heavy-duty commercial vehicles.
             </p>
           </a>
           <a
@@ -57,14 +59,12 @@ export default function LoanServicesPage() {
             </p>
           </a>
           <a
-            href="#vehicle-loan"
+            href="#personal-loan"
             className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:border-amber-400 transition-all"
           >
-            <h2 className="text-lg font-bold text-[#0f2942] mb-2">
-              Commercial Vehicle Loan
-            </h2>
+            <h2 className="text-lg font-bold text-[#0f2942] mb-2">Personal Loan</h2>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Easy funding for tractors, trailers, cranes, JCBs, soil compactors, and other heavy-duty commercial vehicles.
+              Quick access to funds for personal needs such as marriage, medical emergencies, school admissions, or household expenses.
             </p>
           </a>
         </div>
@@ -72,33 +72,40 @@ export default function LoanServicesPage() {
         {/* Detailed Sections */}
         <div className="space-y-8">
           <div
-            id="personal-loan"
+            id="vehicle-loan"
             className="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm space-y-4 scroll-mt-24"
           >
             <span className="inline-block px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-xs font-semibold border border-amber-200">
-              Individual Credit
+              Transport &amp; Logistics
             </span>
-            <h2 className="text-2xl font-bold text-[#0f2942]">Personal Loan</h2>
+            <h2 className="text-2xl font-bold text-[#0f2942]">
+              Commercial Vehicle Loan
+            </h2>
             <p className="text-slate-700 leading-relaxed">
-              Our Personal Loan is designed to offer quick access to funds for your immediate needs. Whether it&apos;s a medical emergency, educational expense, or a family function, we provide timely assistance with:
+              Goodluck Advances and Finlease Limited helps you expand your transport and logistics capabilities with ease. Our Commercial Vehicle Loan is designed to finance a wide range of vehicles essential for business operations. We offer:
             </p>
-            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-700 pt-1">
-              <li className="flex items-center gap-2">
-                <span className="text-amber-500 font-bold">✓</span> Minimal documentation
+            <ul className="space-y-2 text-sm text-slate-700 pt-1">
+              <li className="flex items-start gap-2">
+                <span className="text-amber-500 font-bold">✓</span>
+                <span>Loans for tractors, trailers, buses, mini buses, cars, school van, tourist buses, cranes, JCBs, soil compactors, and more</span>
               </li>
-              <li className="flex items-center gap-2">
-                <span className="text-amber-500 font-bold">✓</span> Flexible repayment options
+              <li className="flex items-start gap-2">
+                <span className="text-amber-500 font-bold">✓</span>
+                <span>Suitable for transporters, contractors, and self-employed individuals</span>
               </li>
-              <li className="flex items-center gap-2">
-                <span className="text-amber-500 font-bold">✓</span> Competitive interest rates
+              <li className="flex items-start gap-2">
+                <span className="text-amber-500 font-bold">✓</span>
+                <span>Flexible repayment options and affordable EMIs</span>
               </li>
-              <li className="flex items-center gap-2">
-                <span className="text-amber-500 font-bold">✓</span> Fast approval and disbursal
+              <li className="flex items-start gap-2">
+                <span className="text-amber-500 font-bold">✓</span>
+                <span>Quick loan disbursal with minimal documentation</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-amber-500 font-bold">✓</span>
+                <span>Transparent terms with no hidden charges</span>
               </li>
             </ul>
-            <p className="text-sm text-slate-600 pt-2">
-              We prioritize your convenience and financial well-being.
-            </p>
           </div>
 
           <div
@@ -139,40 +146,33 @@ export default function LoanServicesPage() {
           </div>
 
           <div
-            id="vehicle-loan"
+            id="personal-loan"
             className="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm space-y-4 scroll-mt-24"
           >
             <span className="inline-block px-3 py-1 rounded-full bg-amber-50 text-amber-700 text-xs font-semibold border border-amber-200">
-              Transport &amp; Logistics
+              Individual Credit
             </span>
-            <h2 className="text-2xl font-bold text-[#0f2942]">
-              Commercial Vehicle Loan
-            </h2>
+            <h2 className="text-2xl font-bold text-[#0f2942]">Personal Loan</h2>
             <p className="text-slate-700 leading-relaxed">
-              Goodluck Advances and Finlease Limited helps you expand your transport and logistics capabilities with ease. Our Commercial Vehicle Loan is designed to finance a wide range of vehicles essential for business operations. We offer:
+              Our Personal Loan is designed to offer quick access to funds for your immediate needs. Whether it&apos;s a medical emergency, educational expense, or a family function, we provide timely assistance with:
             </p>
-            <ul className="space-y-2 text-sm text-slate-700 pt-1">
-              <li className="flex items-start gap-2">
-                <span className="text-amber-500 font-bold">✓</span>
-                <span>Loans for tractors, trailers, buses, mini buses, cars, school van, tourist buses, cranes, JCBs, soil compactors, and more</span>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm text-slate-700 pt-1">
+              <li className="flex items-center gap-2">
+                <span className="text-amber-500 font-bold">✓</span> Minimal documentation
               </li>
-              <li className="flex items-start gap-2">
-                <span className="text-amber-500 font-bold">✓</span>
-                <span>Suitable for transporters, contractors, and self-employed individuals</span>
+              <li className="flex items-center gap-2">
+                <span className="text-amber-500 font-bold">✓</span> Flexible repayment options
               </li>
-              <li className="flex items-start gap-2">
-                <span className="text-amber-500 font-bold">✓</span>
-                <span>Flexible repayment options and affordable EMIs</span>
+              <li className="flex items-center gap-2">
+                <span className="text-amber-500 font-bold">✓</span> Competitive interest rates
               </li>
-              <li className="flex items-start gap-2">
-                <span className="text-amber-500 font-bold">✓</span>
-                <span>Quick loan disbursal with minimal documentation</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="text-amber-500 font-bold">✓</span>
-                <span>Transparent terms with no hidden charges</span>
+              <li className="flex items-center gap-2">
+                <span className="text-amber-500 font-bold">✓</span> Fast approval and disbursal
               </li>
             </ul>
+            <p className="text-sm text-slate-600 pt-2">
+              We prioritize your convenience and financial well-being.
+            </p>
           </div>
         </div>
 

@@ -101,7 +101,7 @@ export function Footer() {
               GOODLUCK ADVANCES AND FINLEASE
             </h3>
             <p className="text-amber-400 text-xs font-medium mb-4">
-              Your trusted partner in personal and vehicle finance.
+              Your trusted partner in commercial vehicle and personal finance.
             </p>
             <div className="space-y-2.5 text-sm text-slate-300">
               <p>

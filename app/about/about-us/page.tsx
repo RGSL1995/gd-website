@@ -25,9 +25,9 @@ export default function AboutUsPage() {
 
           <p className="text-slate-700 text-lg leading-relaxed">
             Goodluck Advances is a RBI-registered Non-Banking Financial Company (NBFC) engaged in lending activities since 1995. With decades of trusted service, we specialize in providing accessible and reliable credit solutions to individuals and businesses. Our core offerings include{" "}
-            <strong className="text-[#0f2942]">Personal Loans</strong>,{" "}
+            <strong className="text-[#0f2942]">Commercial Vehicle Loan</strong>,{" "}
             <strong className="text-[#0f2942]">Machinery &amp; Equipment Loan</strong> and{" "}
-            <strong className="text-[#0f2942]">Commercial Vehicle Loan</strong>, designed to meet the diverse financial needs of our clients with speed, transparency, and integrity.
+            <strong className="text-[#0f2942]">Personal Loans</strong>, designed to meet the diverse financial needs of our clients with speed, transparency, and integrity.
           </p>
 
           <p className="text-slate-700 leading-relaxed">
@@ -35,7 +35,7 @@ export default function AboutUsPage() {
           </p>
 
           <p className="text-slate-700 leading-relaxed">
-            The company specializes in offering accessible Personal Loans, Machinery &amp; Equipment Loan and Commercial Vehicle Loan, focusing on speed, transparency, and customer satisfaction. Over the years, Goodluck has built a reputation for ethical lending, strong governance, and operational excellence.
+            The company specializes in offering accessible Commercial Vehicle Loan, Machinery &amp; Equipment Loan and Personal Loans, focusing on speed, transparency, and customer satisfaction. Over the years, Goodluck has built a reputation for ethical lending, strong governance, and operational excellence.
           </p>
 
           <div className="bg-[#f9fafb] border-l-4 border-amber-500 p-6 rounded-r-xl">

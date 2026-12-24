@@ -42,7 +42,7 @@ export default function MissionVisionPage() {
             <strong className="text-[#0f2942]">empower financial aspirations</strong> by delivering reliable, transparent, and need-based credit services to individuals and small businesses across India.
           </p>
           <p className="text-slate-700 leading-relaxed">
-            We are committed to bridging the financial gap by offering accessible Personal and Vehicle Loans that cater to both urgent needs and long-term goals. Since our inception in{" "}
+            We are committed to bridging the financial gap by offering accessible Commercial Vehicle and Personal Loans that cater to both urgent needs and long-term goals. Since our inception in{" "}
             <strong className="text-[#0f2942]">1995</strong>, we have focused on simplifying the lending process, ensuring fast disbursal, minimal paperwork, and personalized support at every step.
           </p>
 

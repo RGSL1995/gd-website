@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: "%s | Goodluck Advances and Finlease Limited",
   },
   description:
-    "Goodluck Advances and Finlease Limited is an RBI-registered Non-Banking Financial Company (NBFC) since 1995 offering Personal Loans, Machinery & Equipment Loans, and Commercial Vehicle Loans.",
+    "Goodluck Advances and Finlease Limited is an RBI-registered Non-Banking Financial Company (NBFC) since 1995 offering Commercial Vehicle Loans, Machinery & Equipment Loans, and Personal Loans.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
